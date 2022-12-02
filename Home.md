@@ -23,3 +23,6 @@
     - 30분 : 회고
 - 상품 제공
     - 가장 먼저 푼 사람 (git commit 기준)
+
+# Github 계정 등록 요청
+- https://forms.gle/mgCYu2GJ261AzuQd6
